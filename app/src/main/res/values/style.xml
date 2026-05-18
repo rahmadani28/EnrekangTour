@@ -1,0 +1,85 @@
+<resources>
+    <style name="WelcomeTitle">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">#1E1E1E</item>
+        <item name="android:textStyle">bold</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+
+    <style name="WelcomeDesc">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/intensegray</item>
+        <item name="android:textStyle">normal</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+
+    <style name="SignTitle">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/fc</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="SignText">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/fc</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="Bold20">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/fc</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Normal20">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/fc</item>
+        <item name="fontFamily">@font/inter</item>
+    </style>
+
+    <style name="Bold16">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/fc</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Normal16">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/fc</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="Bold12">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/fc</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Normal12">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/fc</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="ImgCircle">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ImgR20">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="ImgR12">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>

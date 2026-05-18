@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_navigation"
+    app:startDestination="@id/homeFragment">
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.enrekangtour.ui.home.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_natureFragment"
+            app:destination="@id/natureFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_culinaryFragment"
+            app:destination="@id/culinaryFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_religiFragment"
+            app:destination="@id/religiFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/natureFragment"
+        android:name="com.example.enrekangtour.ui.home.nature.NatureFragment"
+        android:label="fragment_nature"
+        tools:layout="@layout/fragment_nature" >
+        <action
+            android:id="@+id/action_natureFragment_to_natureDetailFragment"
+            app:destination="@id/natureDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/natureDetailFragment"
+        android:name="com.example.enrekangtour.ui.home.nature.NatureDetailFragment"
+        android:label="fragment_nature_detail"
+        tools:layout="@layout/fragment_nature_detail" >
+        <action
+            android:id="@+id/action_natureDetailFragment_to_natureFragment"
+            app:destination="@id/natureFragment" />
+        <argument
+            android:name="id_nature"
+            app:argType="string"
+            android:defaultValue="0" />
+    </fragment>
+    <fragment
+        android:id="@+id/culinaryFragment"
+        android:name="com.example.enrekangtour.ui.home.culinary.CulinaryFragment"
+        android:label="fragment_culinary"
+        tools:layout="@layout/fragment_culinary" >
+        <action
+            android:id="@+id/action_culinaryFragment_to_culinaryDetailFragment"
+            app:destination="@id/culinaryDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/culinaryDetailFragment"
+        android:name="com.example.enrekangtour.ui.home.culinary.CulinaryDetailFragment"
+        android:label="fragment_culinary_detail"
+        tools:layout="@layout/fragment_culinary_detail" >
+        <action
+            android:id="@+id/action_culinaryDetailFragment_to_culinaryFragment"
+            app:destination="@id/culinaryFragment" />
+        <argument
+            android:name="id_culinary"
+            app:argType="string"
+            android:defaultValue="0"/>
+    </fragment>
+    <fragment
+        android:id="@+id/religiFragment"
+        android:name="com.example.enrekangtour.ui.home.religi.ReligiFragment"
+        android:label="fragment_religi"
+        tools:layout="@layout/fragment_religi" >
+        <action
+            android:id="@+id/action_religiFragment_to_religiDetailFragment"
+            app:destination="@id/religiDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/religiDetailFragment"
+        android:name="com.example.enrekangtour.ui.home.religi.ReligiDetailFragment"
+        android:label="fragment_religi_detail"
+        tools:layout="@layout/fragment_religi_detail" >
+        <action
+            android:id="@+id/action_religiDetailFragment_to_religiFragment"
+            app:destination="@id/religiFragment" />
+        <argument
+            android:name="id_religi"
+            app:argType="string"
+            android:defaultValue="0"/>
+    </fragment>
+    <fragment
+        android:id="@+id/favoriteFragment"
+        android:name="com.example.enrekangtour.ui.favorite.FavoriteFragment"
+        android:label="fragment_favorite"
+        tools:layout="@layout/fragment_favorite" >
+        <action
+            android:id="@+id/action_favoriteFragment_to_natureDetailFragment"
+            app:destination="@id/natureDetailFragment" />
+        <action
+            android:id="@+id/action_favoriteFragment_to_culinaryDetailFragment"
+            app:destination="@id/culinaryDetailFragment" />
+        <action
+            android:id="@+id/action_favoriteFragment_to_religiDetailFragment"
+            app:destination="@id/religiDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.enrekangtour.ui.profile.ProfileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile" >
+        <action
+            android:id="@+id/action_profileFragment_to_editProfileFragment"
+            app:destination="@id/editProfileFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_favoriteFragment"
+            app:destination="@id/favoriteFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.example.enrekangtour.ui.profile.EditProfileFragment"
+        android:label="fragment_edit_profile"
+        tools:layout="@layout/fragment_edit_profile" >
+        <action
+            android:id="@+id/action_editProfileFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+    </fragment>
+</navigation>

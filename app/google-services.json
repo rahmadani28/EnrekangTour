@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "674475663145",
+    "firebase_url": "https://enrekang-tour-default-rtdb.firebaseio.com",
+    "project_id": "enrekang-tour",
+    "storage_bucket": "enrekang-tour.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674475663145:android:7a82ad6b6ec51d5345a138",
+        "android_client_info": {
+          "package_name": "com.example.enrekangtour"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5Zx3rtJ0AsEy5cS7xyjZ6ndtvskIwQDs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
